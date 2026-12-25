@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>setup - cl4nk-er</title>
+<title>Setup - cl4nk-er</title>
 <meta name="description" content="The setup cl4nk-er has at home.">
 <link rel="icon" href="img/fedora.png">
 <link rel="stylesheet" href="style.css">
@@ -12,8 +12,11 @@
 
 <script src="menu.js"></script>
 
-<main>
-<h1>setup</h1>
+<main class="window">
+<div class="title"><img src="img/cisco.png" alt=""> cl4nk-er - Setup</div>
+<div class="page">
+
+<h1>Setup</h1>
 
 <div class="map">
 <i class="cable-v" style="left: 50%; top: 40px; height: 92px"></i>
@@ -23,32 +26,34 @@
 <i class="cable-h planned" style="left: calc(50% + 14px); right: 16.67%; top: 88px"></i>
 <i class="cable-v planned" style="left: 83.33%; top: 88px; height: 44px"></i>
 
-<div class="hop" style="top: 0"><img src="img/router.png" alt=""><span><b>router</b><br>MikroTik RB5009</span></div>
+<div class="hop" style="top: 0"><img src="img/router.png" alt=""><span><b>Router</b><br>MikroTik RB5009</span></div>
 
 <ul class="devices">
-<li><button popovertarget="computer"><img src="img/computer.png" alt=""><u>computer</u></button></li>
-<li><img src="img/nas.png" alt=""><b>storage</b><br>Synology NAS, 64 TB</li>
-<li><img src="img/construction.png" alt=""><b>home server</b><br>Proxmox, work in progress</li>
+<li><button popovertarget="computer"><img src="img/computer.png" alt=""><u>Computer</u></button></li>
+<li><img src="img/nas.png" alt=""><b>Storage</b><br>Synology NAS, 64 TB</li>
+<li><img src="img/construction.png" alt=""><b>Home server</b><br>Proxmox VE, work in progress</li>
 </ul>
 </div>
 
+</div>
+<footer><span><script>updated()</script></span><a href="https://fedoraproject.org"><img src="img/made-on-fedora.png" alt="Made on Fedora" width="88" height="31"></a></footer>
+</main>
 <div id="computer" class="window" popover>
-<div class="title">computer <button popovertarget="computer" popovertargetaction="hide" aria-label="close">x</button></div>
+<div class="title">Computer <button popovertarget="computer" popovertargetaction="hide" aria-label="close">x</button></div>
 <table>
-<tr><th>os</th><td>Fedora Linux 45</td></tr>
-<tr><th>desktop</th><td>KDE Plasma 6.8 on Wayland</td></tr>
-<tr><th>theme</th><td>WhiteSur dark</td></tr>
-<tr><th>font</th><td>Inter</td></tr>
-<tr><th>shell</th><td>bash 5.3</td></tr>
-<tr><th>packages</th><td>2900 (rpm)</td></tr>
-<tr><th>display</th><td>3440 x 1440, 100 Hz</td></tr>
-<tr><th>cpu</th><td>Intel Core i7-11700, 16 threads</td></tr>
-<tr><th>gpu</th><td>GeForce RTX 3060</td></tr>
-<tr><th>memory</th><td>16 GB</td></tr>
-<tr><th>disk</th><td>1 TB</td></tr>
+<tr><th>OS</th><td>Fedora Linux 45</td></tr>
+<tr><th>Desktop</th><td>KDE Plasma 6.8 on Wayland</td></tr>
+<tr><th>Theme</th><td>WhiteSur Dark</td></tr>
+<tr><th>Font</th><td>Inter</td></tr>
+<tr><th>Shell</th><td>Bash 5.3</td></tr>
+<tr><th>Packages</th><td>2900 (RPM)</td></tr>
+<tr><th>Display</th><td>3440 x 1440, 100 Hz</td></tr>
+<tr><th>CPU</th><td>Intel Core i7-11700, 16 threads</td></tr>
+<tr><th>GPU</th><td>NVIDIA GeForce RTX 3060</td></tr>
+<tr><th>Memory</th><td>16 GB</td></tr>
+<tr><th>Disk</th><td>1 TB</td></tr>
 </table>
 </div>
-</main>
 
 </body>
 </html>
