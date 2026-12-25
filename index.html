@@ -6,60 +6,18 @@
 <title>cl4nk-er</title>
 <meta name="description" content="Homepage of cl4nk-er, a network engineer from Bavaria, Germany.">
 <link rel="icon" href="img/fedora.png">
-<style>
-body { background: #fff; color: #000; font: 18px/1.4 "Times New Roman", Times, serif; max-width: 800px; margin: 0 auto; padding: 24px 16px; display: grid; grid-template-columns: 150px 1fr; gap: 32px; align-items: start; }
-main { text-align: center; }
-h1 { font-size: 40px; line-height: 1.1; margin: 0 0 16px; }
-h2 { font-size: 24px; line-height: 1.2; margin: 0 0 12px; }
-ul { list-style: none; margin: 0; padding: 0; }
-img { image-rendering: pixelated; }
-.cable { display: block; width: 100%; max-width: 520px; margin: 28px auto; }
-a { color: #00e; } a:visited { color: #551a8b; } a:active { color: #e00; }
-
-nav { background: #c0c0c0; border: 2px solid; border-color: #fff #000 #000 #fff; outline: 1px solid #808080; padding: 3px; position: sticky; top: 24px; }
-nav b { display: block; background: #000080; color: #fff; font: bold 14px/22px Arial, Helvetica, sans-serif; padding: 0 6px; margin-bottom: 3px; }
-nav a, nav a:visited { display: flex; align-items: center; gap: 8px; color: #000; font: 15px/1 Arial, Helvetica, sans-serif; text-decoration: none; padding: 4px 6px; border: 2px solid; border-color: #fff #808080 #808080 #fff; margin-top: 3px; }
-nav a:hover { background: #dfdfdf; }
-nav a:active { color: #000; border-color: #808080 #fff #fff #808080; }
-nav a:focus-visible { outline: 1px dotted #000; outline-offset: -5px; }
-nav img { width: 32px; height: 32px; }
-
-.icons { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px 0; font-size: 16px; line-height: 1.2; }
-.icons img, .projects img { display: block; width: 64px; height: 64px; margin: 0 auto 6px; }
-.projects li { margin-bottom: 20px; }
-
-@media (max-width: 680px) {
-  body { grid-template-columns: 1fr; gap: 24px; }
-  nav { position: static; }
-  nav ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3px; }
-  .icons { grid-template-columns: repeat(3, 1fr); }
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav>
-<b>menu</b>
-<ul>
-<!-- new entry: copy a line. The # links go to the section with that id. -->
-<li><a href="#about"><img src="img/house.png" alt="">about</a></li>
-<li><a href="#gear"><img src="img/cisco.png" alt="">gear</a></li>
-<li><a href="#projects"><img src="img/folder.png" alt="">projects</a></li>
-<li><a href="https://github.com/cl4nk-er"><img src="img/globe.png" alt="">github</a></li>
-</ul>
-</nav>
+<script src="menu.js"></script>
 
 <main>
-
-<section id="about">
 <h1>cl4nk-er</h1>
 <p>I'm 24, I live in Bavaria, Germany, and I'm mainly a network engineer. In my free time I like homelabbing, reverse engineering, and a little development to automate things I need only twice a year. My personal OS is Fedora 45.</p>
-</section>
 
 <img class="cable" src="img/cable.png" alt="">
 
-<section id="gear">
-<h2>gear</h2>
 <ul class="icons">
 <li><img src="img/fortinet.png" alt="">Fortinet</li>
 <li><img src="img/mikrotik.png" alt="">MikroTik</li>
@@ -77,17 +35,6 @@ nav img { width: 32px; height: 32px; }
 <li><img src="img/automation.png" alt="">Automation</li>
 <li><img src="img/fedora.png" alt="">Fedora 45</li>
 </ul>
-</section>
-
-<img class="cable" src="img/cable.png" alt="">
-
-<section id="projects">
-<h2>projects</h2>
-<ul class="projects">
-<li><a href="https://github.com/cl4nk-er/assaultcube-internal-linux"><img src="img/gamepad.png" alt="">assaultcube-internal-linux</a><br>mod menu for AssaultCube, a study project</li>
-</ul>
-</section>
-
 </main>
 
 </body>

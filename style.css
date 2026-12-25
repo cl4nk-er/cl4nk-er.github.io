@@ -1,0 +1,32 @@
+body { background: #fff; color: #000; font: 18px/1.4 "Times New Roman", Times, serif; margin: 0; padding: 12px; display: grid; grid-template-columns: 150px 1fr; gap: 32px; align-items: start; }
+main { text-align: center; width: 100%; max-width: 640px; margin: 0 auto; padding: 12px 0; box-sizing: border-box; }
+h1 { font-size: 40px; line-height: 1.1; margin: 0 0 16px; }
+h2 { font-size: 24px; line-height: 1.2; margin: 0 0 12px; }
+ul { list-style: none; margin: 0; padding: 0; }
+img { image-rendering: pixelated; }
+.cable { display: block; width: 100%; max-width: 520px; margin: 28px auto; }
+a { color: #00e; } a:visited { color: #551a8b; } a:active { color: #e00; }
+
+nav { background: #c0c0c0; border: 2px solid; border-color: #fff #000 #000 #fff; outline: 1px solid #808080; padding: 3px; position: sticky; top: 12px; }
+nav b { display: block; background: #000080; color: #fff; font: bold 14px/22px Arial, Helvetica, sans-serif; padding: 0 6px; margin-bottom: 3px; }
+nav a, nav a:visited { display: flex; align-items: center; gap: 8px; color: #000; font: 15px/1 Arial, Helvetica, sans-serif; text-decoration: none; padding: 4px 6px; border: 2px solid; border-color: #fff #808080 #808080 #fff; margin-top: 3px; }
+nav a[aria-current] { border-color: #808080 #fff #fff #808080; background: #dfdfdf; }
+nav a:hover { background: #dfdfdf; }
+nav a:active { color: #000; border-color: #808080 #fff #fff #808080; }
+nav a:focus-visible { outline: 1px dotted #000; outline-offset: -5px; }
+nav img { width: 32px; height: 32px; }
+
+.icons { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px 0; font-size: 16px; line-height: 1.2; }
+.icons img, .list img { display: block; width: 64px; height: 64px; margin: 0 auto 6px; }
+.list li { margin-bottom: 28px; }
+.list b { display: block; }
+table { margin: 8px auto 0; border: 2px solid; border-color: #808080 #fff #fff #808080; outline: 1px solid #c0c0c0; border-collapse: separate; border-spacing: 0; font-size: 16px; text-align: left; }
+th, td { padding: 3px 10px; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #c0c0c0; font-weight: normal; white-space: nowrap; }
+
+@media (max-width: 680px) {
+  body { grid-template-columns: 1fr; gap: 24px; }
+  nav { position: static; }
+  nav ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3px; }
+  .icons { grid-template-columns: repeat(3, 1fr); }
+}
