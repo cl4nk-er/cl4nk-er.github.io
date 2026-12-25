@@ -1,5 +1,5 @@
 body { background: #fff; color: #000; font: 18px/1.4 "Times New Roman", Times, serif; margin: 0; padding: 12px; display: grid; grid-template-columns: 150px 1fr; gap: 32px; align-items: start; }
-main { text-align: center; width: 100%; max-width: 640px; margin: 0 auto; padding: 12px 0; box-sizing: border-box; }
+main { text-align: center; width: 100%; max-width: 640px; margin: 0; padding: 12px 0; box-sizing: border-box; }
 h1 { font-size: 40px; line-height: 1.1; margin: 0 0 16px; }
 h2 { font-size: 24px; line-height: 1.2; margin: 0 0 12px; }
 ul { list-style: none; margin: 0; padding: 0; }
@@ -17,12 +17,30 @@ nav a:focus-visible { outline: 1px dotted #000; outline-offset: -5px; }
 nav img { width: 32px; height: 32px; }
 
 .icons { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px 0; font-size: 16px; line-height: 1.2; }
-.icons img, .list img { display: block; width: 64px; height: 64px; margin: 0 auto 6px; }
+.icons img, .list img, .map img { display: block; width: 64px; height: 64px; margin: 0 auto 6px; }
 .list li { margin-bottom: 28px; }
 .list b { display: block; }
-table { margin: 8px auto 0; border: 2px solid; border-color: #808080 #fff #fff #808080; outline: 1px solid #c0c0c0; border-collapse: separate; border-spacing: 0; font-size: 16px; text-align: left; }
+table { width: 100%; background: #fff; border: 2px solid; border-color: #808080 #fff #fff #808080; border-collapse: separate; border-spacing: 0; font-size: 16px; text-align: left; }
 th, td { padding: 3px 10px; vertical-align: top; overflow-wrap: anywhere; }
 th { background: #c0c0c0; font-weight: normal; white-space: nowrap; }
+
+.map { position: relative; margin: 28px 0; padding-top: 208px; }
+.map img { position: relative; margin-bottom: 4px; }
+.map i { position: absolute; box-sizing: border-box; background: #00f; border: 2px solid #000; }
+.cable-v { width: 8px; margin-left: -4px; }
+.cable-h { height: 8px; margin: 0 -4px; }
+.map .planned { border: 0; background: repeating-linear-gradient(90deg, #808080 0 8px, transparent 8px 14px); }
+.map .cable-v.planned { background: repeating-linear-gradient(#808080 0 8px, transparent 8px 14px); }
+.hop { position: absolute; left: 0; right: 0; }
+.hop span { position: absolute; left: calc(50% + 44px); top: 50%; transform: translateY(-50%); text-align: left; line-height: 1.2; }
+.devices { display: grid; grid-template-columns: repeat(3, 1fr); font-size: 16px; line-height: 1.25; }
+.devices li { padding: 0 4px; }
+.devices button { display: block; margin: 0 auto; padding: 0; border: 0; background: none; color: #00e; font: inherit; font-weight: bold; cursor: pointer; }
+
+.window { padding: 3px; background: #c0c0c0; border: 2px solid; border-color: #fff #000 #000 #fff; outline: 1px solid #808080; color: #000; width: 340px; max-width: calc(100vw - 32px); box-sizing: border-box; }
+.window .title { display: flex; justify-content: space-between; align-items: center; background: #000080; color: #fff; font: bold 14px/24px Arial, Helvetica, sans-serif; padding: 0 3px 0 6px; margin-bottom: 3px; }
+.window .title button { width: 20px; height: 18px; padding: 0; background: #c0c0c0; color: #000; border: 2px solid; border-color: #fff #404040 #404040 #fff; font: bold 12px/12px Arial, Helvetica, sans-serif; cursor: pointer; }
+.window .title button:active { border-color: #404040 #fff #fff #404040; }
 
 @media (max-width: 680px) {
   body { grid-template-columns: 1fr; gap: 24px; }
