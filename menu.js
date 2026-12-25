@@ -1,7 +1,7 @@
 // The menu on every page. New entry: copy a line. [icon in img/, name, link]
 const menu = [
   ["house", "about", "index.html"],
-  ["cisco", "gear", "gear.html"],
+  ["cisco", "setup", "setup.html"],
   ["folder", "projects", "projects.html"],
   ["globe", "github", "https://github.com/cl4nk-er"],
 ];
