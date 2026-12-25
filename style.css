@@ -23,11 +23,8 @@ nav a[aria-current] { background: repeating-conic-gradient(#fff 0 25%, #c0c0c0 0
 nav a:focus-visible, button:focus-visible { outline: 1px dotted #000; outline-offset: -4px; }
 
 /* pages */
-.cable { max-width: 520px; height: 40px; margin: 24px auto; image-rendering: pixelated;
-  background:
-    url(img/rj45-left.png) left / 76px 40px no-repeat,
-    url(img/rj45-right.png) right / 76px 40px no-repeat,
-    linear-gradient(#000 0 2px, #8080ff 2px 4px, #00f 4px 14px, #000 14px) center / calc(100% - 150px) 16px no-repeat; }
+/* the plugs keep their size, only the cable between them stretches */
+.cable { box-sizing: border-box; max-width: 520px; height: 28px; margin: 24px auto; border: solid transparent; border-width: 0 46px 0 44px; border-image: url(img/console-cable.png) 0 23 0 22 fill; image-rendering: pixelated; }
 .icons { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px 0; font-size: 15px; line-height: 1.2; }
 .icons img, .list img, .map img { display: block; width: 64px; height: 64px; margin: 0 auto 6px; }
 .list li + li { margin-top: 28px; }
