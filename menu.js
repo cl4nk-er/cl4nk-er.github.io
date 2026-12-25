@@ -1,17 +1,16 @@
-// The menu on every page. New entry: copy a line. [icon in img/, name, link]
+// The top of every page. New menu entry: copy a line. [name, link]
 const menu = [
-  ["house", "About", "index.html"],
-  ["cisco", "Setup", "setup.html"],
-  ["folder", "Projects", "projects.html"],
-  ["globe", "GitHub", "https://github.com/cl4nk-er"],
+  ["About", "index.html"],
+  ["Setup", "setup.html"],
+  ["Projects", "projects.html"],
+  ["GitHub", "https://github.com/cl4nk-er"],
 ];
 
 const here = location.pathname.split("/").pop().replace(/\.html$/, "") || "index";
-const entries = menu.map(([icon, name, link]) => {
-  const current = link === here + ".html" ? ' aria-current="page"' : "";
-  return `<li><a href="${link}"${current}><img src="img/${icon}.png" alt="">${name}</a></li>`;
-});
-document.write(`<nav class="window"><div class="title">Menu</div><ul>${entries.join("")}</ul></nav>`);
+const entries = menu.map(([name, link]) =>
+  link === here + ".html" ? `<b aria-current="page">[${name}]</b>` : `<a href="${link}">[${name}]</a>`
+);
+document.write(`<header><div class="bar"><span>cl4nk</span><span>-er</span></div><nav>${entries.join(" ")}</nav></header>`);
 
 // The day this page was last put online, from the server.
 function updated() {
